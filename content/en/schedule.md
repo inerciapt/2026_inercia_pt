@@ -51,6 +51,11 @@ GB Studio is a drag and drop game creator for making Game Boy games. You can gen
 [Philip](https://phil-bad-dad-games.itch.io/) attends the Game Creators Club at Lusófona University and has given workshops on GB Studio, a game engine for the Game Boy. He has also contributed articles to GB studio central, an online resource for the application. His games and interactive pixel art can be found on [itch.io](https://itch.io/) where he uses the alias [“Bad Dad”](https://phil-bad-dad-games.itch.io/).
 {{< /details >}}|
 | {{< jtzr-time >}}11:00{{< /jtzr-time >}} | {{< cl1 class="tt deadline" >}}DEADLINE{{</cl1>}} | Deadline for submitting productions|
+| {{< jtzr-time >}}13:00{{< /jtzr-time >}} | {{< cl1 class="tt performance" >}}LIVE ACT{{</cl1>}} | {{< details summary="Slug Beetle" >}}
+![Slug Beetle](/images/slugbeetle.jpeg)
+Slug Beetle is an electronic music project created and produced by Portuguese multimedia artist Edgar Matos.
+The project is known for its exploration of experimental electronic sounds, ambient music, and modular synthesizers, with releases primarily published through the independent label Phonotactics.
+{{< /details >}}|
 | {{< jtzr-time >}}14:00{{< /jtzr-time >}} | {{< cl1 class="tt event" >}}EVENT{{</cl1>}} | {{< details summary="Roundtable on the use of AI in digital art" >}}
 Generative AI is not allowed in most competitions at the majority of the Demoscene events. Why is that, and should we slow down the adoption of AI in general or welcome it with open arms? Advantages, disadvantages, content training and environment concerns will be the topics for discussions. Moderated by [Manuel Correia](https://gamesbymanuel.com/bio/).
 {{< /details >}}|
@@ -68,6 +73,7 @@ Generative AI is not allowed in most competitions at the majority of the Demosce
 ![Teo](/images/teo.webp)
 He’s an Amiga musician with a long list of music releases, and has been involved with groups including Focus Design and Rebels. He has also helped organize Evoke for years, and this year he will bring some beats and vibes to our silent disco. Bring your own headphones and wifi capable device (like a phone) and dance away!
 {{< /details >}}|
+| | | |
 {{< jtzr-anchor-date-colspan datetime="2026-12-06" >}}Sunday · 6 December{{< /jtzr-anchor-date-colspan >}}
 | {{< jtzr-time >}}10:00{{< /jtzr-time >}} | {{< cl1 class="tt event" >}}EVENT{{</cl1>}} | {{< details summary="Pancake Breakfast party" >}}
 ![Pancakes](/images/DSC05470.webp)

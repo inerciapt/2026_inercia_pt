@@ -52,6 +52,11 @@ O GB Studio é um criador de jogos de arrastar e largar para fazer jogos de Game
 O [Philip](https://phil-bad-dad-games.itch.io/) frequenta o Game Creators Club na Universidade Lusófona e tem orientado workshops sobre o GB Studio, um motor de jogo para a Game Boy. Contribuiu também com artigos para o GB Studio Central, um recurso online dedicado a esta aplicação. Os seus jogos e pixel art interativa podem ser encontrados no [itch.io](https://itch.io/), onde utiliza o pseudónimo [“Bad Dad”](https://phil-bad-dad-games.itch.io/).
 {{< /details >}}|
 | {{< jtzr-time >}}11:00{{< /jtzr-time >}} | {{< cl1 class="tt deadline" >}}PRAZO{{</cl1>}} | Prazo para entrega de produções |
+| {{< jtzr-time >}}13:00{{< /jtzr-time >}} | {{< cl1 class="tt performance" >}}LIVE ACT{{</cl1>}} | {{< details summary="Slug Beetle" >}}
+![Slug Beetle](/images/slugbeetle.jpeg)
+Slug Beetle é um projeto de música eletrónica criado e produzido pelo artista multimédia português Edgar Matos.
+O projeto destaca-se pela exploração de sonoridades eletrónicas experimentais, ambient e sintetizadores modulares, com lançamentos editados maioritariamente através da editora independente Phonotactics.
+{{< /details >}}|
 | {{< jtzr-time >}}14:00{{< /jtzr-time >}} | {{< cl1 class="tt event" >}}EVENTO{{</cl1>}} | {{< details summary="Mesa redonda sobre o uso da IA na arte digital" >}}
 A IA generativa não é permitida na maioria das competições da maioria dos eventos da Demoscene. Porquê, e devemos abrandar a adoção da IA em geral ou recebê-la de braços abertos? Vantagens, desvantagens, treino de conteúdos e preocupações ambientais serão os tópicos de discussão. Moderado por [Manuel Correia](https://gamesbymanuel.com/bio/).
 {{< /details >}}|
@@ -69,6 +74,7 @@ A IA generativa não é permitida na maioria das competições da maioria dos ev
 ![Teo](/images/teo.webp)
 É um músico de Amiga com uma longa lista de produções e já participou em grupos como Focus Design e Rebels. Também ajudou a organizar a Evoke durante anos e, este ano, trará ritmos e boas vibrações para a nossa silent disco. Tragam os vossos auscultadores e um dispositivo com Wi-Fi (como um telemóvel) e dancem até cair!
 {{< /details >}}|
+| | | |
 {{< jtzr-anchor-date-colspan datetime="2026-12-06" >}}Domingo · 6 de Dezembro{{< /jtzr-anchor-date-colspan >}}
 | {{< jtzr-time >}}10:00{{< /jtzr-time >}} | {{< cl1 class="tt event" >}}EVENTO{{</cl1>}} | {{< details summary="Pequeno-almoço com panquecas" >}}
 ![Panquecas](/images/DSC05470.webp)
