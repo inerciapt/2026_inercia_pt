@@ -28,6 +28,9 @@ GLSL (OpenGL Shading Language) is a programming language used to write code that
 
 [Hugo 'alien' Lino](https://demozoo.org/sceners/108887/) is a portuguese coder living in Vienna, Austria and part of Eucalyptus and ScenePT All Stars groups. He has been making demos and is part of Inércia's organizing team since he joined the Demoscene in 2019.
 {{< /details >}}|
+| {{< jtzr-time >}}18:30{{< /jtzr-time >}} | {{< cl1 class="tt event" >}}EVENT{{</cl1>}} | {{< details summary="D3 - Digital Rights Drinks (bar)" >}}
+![Digital Rights Drinks](/images/digital_rights_drinks.jpg)
+{{< /details >}}|
 | {{< jtzr-time >}}19:00{{< /jtzr-time >}} | {{< cl1 class="tt performance" >}}SEMINAR{{</cl1>}} | {{< details summary="TIC-80 Tooling (Carl 'tenfour' Corcoran)" >}}
 ![TIC-80](/images/tic80.gif)
 TIC-80 is a free and open source fantasy computer for making, playing and sharing tiny games, and you can also make demos with it.
@@ -43,6 +46,7 @@ In this one-hour seminar you will be introduced to new tools that make TIC-80 de
 ![Bacter](/images/bacter.jpg)
 [Bacter](https://demozoo.org/sceners/3510/) has been around the Demoscene since the 90s and a regular at Inércia in the past years. For the second time, he will deliver smooth and sexy beats for us to enjoy - this time, in silence! Bring your own headphones and wifi capable device (like a phone) and dance your socks off through the night.
 {{< /details >}}|
+| | | |
 {{< jtzr-anchor-date-colspan datetime="2026-12-05" >}}Saturday · 5 December{{< /jtzr-anchor-date-colspan >}}
 | {{< jtzr-time >}}10:00{{< /jtzr-time >}} | {{< cl1 class="tt performance" >}}WORKSHOP{{</cl1>}} | {{< details summary="Gameboy dev with GB Studio (Philip 'Bad-Dad' Hunt)" >}}
 ![GB Studio](/images/gbstudio.webp)

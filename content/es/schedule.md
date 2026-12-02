@@ -28,6 +28,9 @@ GLSL (OpenGL Shading Language) es un lenguaje de programación que se utiliza pa
 
 [Hugo 'alien' Lino](https://demozoo.org/sceners/108887/) es un programador portugués que vive en Viena, Austria, y forma parte de los grupos Eucalyptus y ScenePT All Stars. Lleva haciendo demos y forma parte del equipo organizador de Inércia desde que se unió a la Demoscene en 2019.
 {{< /details >}}|
+| {{< jtzr-time >}}18:30{{< /jtzr-time >}} | {{< cl1 class="tt event" >}}EVENT{{</cl1>}} | {{< details summary="D3 - Digital Rights Drinks (bar area)" >}}
+![Digital Rights Drinks](/images/digital_rights_drinks.jpg)
+{{< /details >}}|
 | {{< jtzr-time >}}19:00{{< /jtzr-time >}} | {{< cl1 class="tt performance" >}}SEMINARIO{{</cl1>}} | {{< details summary="Herramientas TIC-80 (Carl 'tenfour' Corcoran)" >}}
 ![TIC-80](/images/tic80.gif)
 TIC-80 es un ordenador de fantasía gratuito y de código abierto para crear, jugar y compartir pequeños juegos, y también puedes hacer demos con él.
@@ -43,6 +46,7 @@ En este seminario de una hora, te presentaremos nuevas herramientas que hacen qu
 ![Bacter](/images/bacter.jpg)
 [Bacter](https://demozoo.org/sceners/3510/) lleva en la Demoscene desde los años 90 y es un habitual de Inércia en los últimos años. Por segunda vez, nos deleitará con ritmos suaves y sensuales — ¡esta vez, en silencio! Traed vuestros propios auriculares y un dispositivo con wifi (como un móvil) y bailad toda la noche.
 {{< /details >}}|
+| | | |
 {{< jtzr-anchor-date-colspan datetime="2026-12-05" >}}Sábado · 5 de Diciembre{{< /jtzr-anchor-date-colspan >}}
 | {{< jtzr-time >}}10:00{{< /jtzr-time >}} | {{< cl1 class="tt performance" >}}WORKSHOP{{</cl1>}} | {{< details summary="Desarrollo de juegos para Gameboy con GB Studio (Philip 'Bad_Dad' Hunt)" >}}
 ![GB Studio](/images/gbstudio.webp)
