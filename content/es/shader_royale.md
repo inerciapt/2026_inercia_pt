@@ -28,6 +28,7 @@ Copia los contenidos del directorio `textures` al directorio del mismo nombre de
                 noise.png
                 tex1.jpg
                 [...]
+                Inercia2026.png
                 InerciaID.png
                 InerciaBW.png
                 InerciaID_t.png
@@ -53,7 +54,7 @@ Dentro del directorio del Bonzomatic actualiza el `config.json` para añadir las
             [...]
 ```
 
-Borra o renombra el fichero `shader.glsl` si existe en tu directorio del Bonzomatic y ejecuta el programa. Deberías tener unas nuevas referencias uniform de texturas listadas en la parte superior: `texInerciID` , `texInerciBW` , `texInerciaID_t` y `texInerciaBW_t`.
+Borra o renombra el fichero `shader.glsl` si existe en tu directorio del Bonzomatic y ejecuta el programa. Deberías tener unas nuevas referencias uniform de texturas listadas en la parte superior: `texInercia2026` , `texInerciaID` , `texInerciaBW` , `texInerciaID_t` y `texInerciaBW_t`.
 
 Puedes utilizar el código de ejemplo de `testTexture.glsl` para validar que las texturas están funcionando. El código también incluye una función getTexture que redimensiona la textura al aspecto ratio correcto e invierte el eje de las Y.
 
