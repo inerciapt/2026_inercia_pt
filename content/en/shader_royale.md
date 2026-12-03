@@ -30,6 +30,7 @@ Copy the content of the textures directory and paste everythning inside your Bon
                 noise.png
                 tex1.jpg
                 [...]
+                Inercia2026.png
                 InerciaID.png
                 InerciaBW.png
                 InerciaID_t.png
@@ -55,7 +56,7 @@ Inside you bonzomatic folder, update your `config.json` to add the texture like 
             [...]
 ```
 
-Erase or move the `shader.glsl` if it exists on your Bonzomatic directory and start Bonzomatic. You should see a few new textures called `texInerciaID` , `texInerciaBW` , `texInerciaID_t` and `texInerciaBW_t` in the list of uniform texture at the top of the file.
+Erase or move the `shader.glsl` if it exists on your Bonzomatic directory and start Bonzomatic. You should see a few new textures called `texInercia2026` , `texInerciaID` , `texInerciaBW` , `texInerciaID_t` and `texInerciaBW_t` in the list of uniform texture at the top of the file.
 
 You can use the `testTexture.glsl` to check it works. The testTexture.glsl also contain a helper function getTexture that resize the texture to the correct ratio and reverse the Y axis.
 
