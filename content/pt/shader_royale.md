@@ -28,9 +28,10 @@ Copia os conteúdos da directoria `textures` para a directoria do mesmo nome do 
                 noise.png
                 tex1.jpg
                 [...]
-                Inercia2026.png
                 InerciaID.png
                 InerciaBW.png
+                InerciaID_t.png
+                InerciaBW_t.png
 ```
           
 Dentro da directoria do Bonzomatic actualiza o `config.json` para adicionar as referências às novas texturas, deverá parecer algo assim:
@@ -45,12 +46,14 @@ Dentro da directoria do Bonzomatic actualiza o `config.json` para adicionar as r
               "texTex4": "textures/tex4.jpg",
               "texInercia2026": "textures/Inercia2026.png",
               "texInerciaID": "textures/InerciaID.png",
-              "texInerciaBW": "textures/InerciaBW.png"
+              "texInerciaBW": "textures/InerciaBW.png",
+              "texInerciaID_t": "textures/InerciaID_t.png",
+              "texInerciaBW_t": "textures/InerciaBW_t.png"
             },
             [...]
 ```
 
-Apaga ou renomeia o ficheiro `shader.glsl` se ele existir na tua directoria do Bonzomatic e executa o programa. Deverás ter umas novas referências uniform de texturas listadas no topo: `texInercia2026`, `texInerciaID` e `texInerciaBW`.
+Apaga ou renomeia o ficheiro `shader.glsl` se ele existir na tua directoria do Bonzomatic e executa o programa. Deverás ter umas novas referências uniform de texturas listadas no topo: `texInerciaID` , `texInerciaBW` , `texInerciaID_t` e `texInerciaBW_t`.
 
 Podes utilizar o código exemplo de `testTexture.glsl` para validar que as texturas estão a funcionar. O código também inclui uma função getTexture que redimensiona a textura para o aspect ratio correcto e invert o eixo dos Y.
 
