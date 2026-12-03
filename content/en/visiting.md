@@ -6,7 +6,7 @@ summary: "Let us know you are coming"
 
 You do not need to register on this form to participate remotely.
 
-The venue has a limited attendance capacity, early registration of your physical attendance helps us plan things better. You can register your physical attendance plans using [this form](register) or [through email](mailto:info@inercia.pt&subject=Inércia%202026).
+Live registration is closed, but you're still welcome to show up in person—we're not at capacity.
 
 ## Visitors
 
