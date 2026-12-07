@@ -19,9 +19,10 @@ defaultContentLanguageInSubdir = true
   scenelinksat = "watch/inercia"
 
   # Change to show Partyman button on navbar
-  acceptingsubmissions = true
+  acceptingsubmissions = false
+  
   # Change this mofo to true Friday midday
-  wearelive = true
+  wearelive = false
 
   # PostParty button thing
   postparty = false
