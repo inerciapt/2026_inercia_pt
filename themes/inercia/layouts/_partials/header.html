@@ -18,15 +18,6 @@
 				<ul class="b-siteNav__items">
 					{{ $currentPage := . }}
 
-					<!-- POSTPARTY variables in TOML file -->
-					{{ if .Site.Params.postparty }}
-					<li class="b-siteNav__item">
-						<a id="header_postparty" class="b-siteNav__link highlight" href="./postparty">
-							<span class="b-siteNav__item-label">PostParty</span>
-						</a>
-					</li>					
-					{{ end }}
-
 					<!-- LIVE variables in TOML file -->
 					{{ if .Site.Params.wearelive }}
 					<li class="b-siteNav__item">

@@ -1574,7 +1574,7 @@ table {
 	}
 }
 
-.highlight {
+#header_postparty {
 	--color-postparty: #92FFF0;
 	color: var(--color-postparty);
 	text-transform: uppercase;
@@ -1583,7 +1583,7 @@ table {
 	animation-iteration-count: infinite;
 }
 
-.highlight[aria-current] {
+#header_postparty[aria-current] {
 	color: var(--color-postparty);
 	animation: none;
 	transform: scale(1.05);
