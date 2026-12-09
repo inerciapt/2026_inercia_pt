@@ -25,7 +25,7 @@ defaultContentLanguageInSubdir = true
   wearelive = false
 
   # PostParty button thing
-  postparty = false
+  postparty = true
 
 [languages]
   [languages.pt]
